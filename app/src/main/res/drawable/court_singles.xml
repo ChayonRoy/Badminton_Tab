@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="191dp"
+    android:height="105dp"
+    android:viewportWidth="1907"
+    android:viewportHeight="1046">
+
+    <!-- Subtle dark surround / out-of-bounds singles top & bottom tramlines -->
+    <path
+        android:fillColor="#023A07"
+        android:pathData="M0,0h1907v1046H0z" />
+
+    <!-- Active in-bounds Singles court (two-tone professional turf) -->
+    <path
+        android:fillColor="#04620B"
+        android:pathData="M14,98h1879v850H14z" />
+
+    <!-- Subtle darker turf between service lines for depth -->
+    <path
+        android:fillColor="#03560A"
+        android:pathData="M660,98h587v850H660z" />
+
+    <!-- ALL BWF COURT LINES DRAWN CRISP WHITE ON TOP -->
+
+    <!-- Outer doubles boundary frame -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14,14h1879v1018H14z"
+        android:strokeWidth="15"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Inner doubles long-service lines (symmetric: x=108 & x=1799) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M108,14v1018M1799,14v1018"
+        android:strokeWidth="12"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Inner horizontal SINGLES sidelines (symmetric: y=98 & y=948) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14,98h1879M14,948h1879"
+        android:strokeWidth="16"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Short service lines (symmetric: x=660 & x=1247) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M660,14v1018M1247,14v1018"
+        android:strokeWidth="16"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Horizontal center dividing lines (left & right halves) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14,523h646M1247,523h646"
+        android:strokeWidth="16"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Center net line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M953.5,14v1018"
+        android:strokeWidth="18"
+        android:strokeColor="#FFFFFF" />
+
+</vector>
