@@ -1,11 +1,10 @@
 <resources>
     <string name="app_name">Badminton Tab</string>
-    <string name="Welcome">Welcome To Badminton Tab</string>
-    <string name="input_Name">Insert Players Name</string>
-    <string name="service_1st"> Who Will Service First</string>
-    <string name="developer"> Developed by: Chayon Roy</string>
-    <string name="local_match"> Double Service Match</string>
-    <string name="choose_match"> Choose A Match </string>
+    <string name="Welcome">Welcome to Badminton Tab</string>
+    <string name="service_1st">Who Will Serve First?</string>
+    <string name="developer">Developed by: Chayon Roy</string>
+    <string name="local_match">Double Service Match</string>
+    <string name="choose_match">Choose a Match</string>
 
     <!-- Common labels -->
     <string name="team_a">Team A</string>
@@ -79,4 +78,31 @@
     <string name="changing_sides_title">Changing Sides</string>
     <string name="cd_swapped_sides">Swapped sides</string>
     <string name="sides_rotated_message">Court sides have been rotated</string>
+
+    <!-- Push Notifications -->
+    <string name="default_notification_channel_id" translatable="false">badminton_tab_general</string>
+    <string name="default_notification_channel_name">Match Updates &amp; Alerts</string>
+    <string name="default_notification_channel_desc">Notifications for announcements, updates, and match reminders</string>
+
+    <!-- Force Update -->
+    <string name="cd_update_icon">App update</string>
+    <string name="update_badge_required">UPDATE REQUIRED</string>
+    <string name="update_default_title">Update Required</string>
+    <string name="update_default_message">A new version of Badminton Tab is available with important improvements. Please update to continue.</string>
+    <string name="update_now">Update Now</string>
+    <string name="update_arrow">\u2192</string>
+    <string name="version_placeholder">v1.0.0</string>
+    <string name="version_label">v%1$s</string>
+    <string name="update_link_error">Could not open update link. Please update from the Play Store.</string>
+
+    <!-- Social Share -->
+    <string name="share_result">Share Result</string>
+    <string name="share_chooser_title">Share Match Result</string>
+    <string name="share_error">Could not generate result image. Please try again.</string>
+    <string name="play_store_url" translatable="false">https://play.google.com/store/apps/details?id=com.chayonroy.BadmintonTab</string>
+    <string name="share_caption_win">%1$s wins %2$d - %3$d against %4$s!\n\nScored with Badminton Tab:\n%5$s\n#Badminton #BadmintonTab</string>
+    <string name="share_caption_draw">Epic draw! %1$s (%2$d) vs %3$s (%4$d)\n\nScored with Badminton Tab:\n%5$s\n#Badminton #BadmintonTab</string>
+    <string name="share_card_subtitle">OFFICIAL MATCH RESULT</string>
+    <string name="share_card_footer_title">Scored with Badminton Tab</string>
+    <string name="share_card_footer_sub">Fast • Smart • Courtside Scoreboard</string>
 </resources>

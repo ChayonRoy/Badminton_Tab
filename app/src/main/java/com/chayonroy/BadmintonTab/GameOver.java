@@ -67,7 +67,7 @@ public class GameOver extends AppCompatActivity {
             an1.setVisibility(View.VISIBLE);
             an1.playAnimation();
             an2.pauseAnimation();
-            an2.setVisibility(View.INVISIBLE);
+            an2.setVisibility(View.GONE);
         } else if (b > a) {
             winnerBanner.setText(R.string.team_b_wins);
             cardTeamB.setBackgroundResource(R.drawable.bg_gameover_winner);
@@ -78,7 +78,7 @@ public class GameOver extends AppCompatActivity {
             an2.setVisibility(View.VISIBLE);
             an2.playAnimation();
             an1.pauseAnimation();
-            an1.setVisibility(View.INVISIBLE);
+            an1.setVisibility(View.GONE);
         } else {
             winnerBanner.setText(R.string.match_draw);
             cardTeamA.setBackgroundResource(R.drawable.bg_gameover_card);
@@ -90,6 +90,11 @@ public class GameOver extends AppCompatActivity {
             an1.playAnimation();
             an2.playAnimation();
         }
+
+        Button shareResult = findViewById(R.id.btnShareResult);
+        shareResult.setOnClickListener(view ->
+                ShareCardHelper.shareMatchResult(GameOver.this, nameA, nameB, a, b)
+        );
 
         newmatch.setOnClickListener(view -> {
             Intent intent = new Intent(GameOver.this, MainActivity.class);

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="AnimatedBadmintonBgView">
+        <attr name="bgScene" format="enum">
+            <enum name="home" value="0" />
+            <enum name="choice" value="1" />
+            <enum name="single_form" value="2" />
+            <enum name="doubles_form" value="3" />
+            <enum name="intl_form" value="4" />
+            <enum name="singles_match" value="5" />
+            <enum name="doubles_match" value="6" />
+            <enum name="intl_match" value="7" />
+            <enum name="victory" value="8" />
+        </attr>
+    </declare-styleable>
+</resources>

@@ -116,15 +116,33 @@
                 android:textSize="19sp"
                 android:textStyle="bold" />
 
-            <TextView
-                android:id="@+id/teamApoint"
-                android:layout_width="wrap_content"
+            <FrameLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:text="@string/score_zero"
-                android:textColor="#FFFFFF"
-                android:textSize="48sp"
-                android:textStyle="bold" />
+                android:minHeight="74dp">
+
+                <TextView
+                    android:id="@+id/teamApoint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="@string/score_zero"
+                    android:textColor="#FFFFFF"
+                    android:textSize="52sp"
+                    android:textStyle="bold" />
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/animationView3"
+                    android:layout_width="74dp"
+                    android:layout_height="74dp"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_marginEnd="6dp"
+                    android:visibility="gone"
+                    app:lottie_autoPlay="true"
+                    app:lottie_loop="true"
+                    app:lottie_rawRes="@raw/games_bg" />
+            </FrameLayout>
 
         </LinearLayout>
 
@@ -201,80 +219,81 @@
                 android:textSize="19sp"
                 android:textStyle="bold" />
 
-            <TextView
-                android:id="@+id/teamBpoint"
-                android:layout_width="wrap_content"
+            <FrameLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:text="@string/score_zero"
-                android:textColor="#FFFFFF"
-                android:textSize="48sp"
-                android:textStyle="bold" />
+                android:minHeight="74dp">
+
+                <TextView
+                    android:id="@+id/teamBpoint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="@string/score_zero"
+                    android:textColor="#FFFFFF"
+                    android:textSize="52sp"
+                    android:textStyle="bold" />
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/animationView2"
+                    android:layout_width="74dp"
+                    android:layout_height="74dp"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_marginEnd="6dp"
+                    android:visibility="gone"
+                    app:lottie_autoPlay="true"
+                    app:lottie_loop="true"
+                    app:lottie_rawRes="@raw/games_bg" />
+            </FrameLayout>
 
         </LinearLayout>
 
         <!-- Bottom Action Row -->
-        <androidx.constraintlayout.widget.ConstraintLayout
+        <LinearLayout
             android:id="@+id/bottomActions"
-            android:layout_width="0dp"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:gravity="center"
+            android:orientation="horizontal"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent">
 
-            <com.airbnb.lottie.LottieAnimationView
-                android:id="@+id/animationView3"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
-                android:layout_marginEnd="12dp"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintDimensionRatio="1:1"
-                app:layout_constraintEnd_toStartOf="@+id/newMatch"
-                app:layout_constraintHeight_max="84dp"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent"
-                app:layout_constraintWidth_max="84dp"
-                app:lottie_autoPlay="true"
-                app:lottie_loop="true"
-                app:lottie_rawRes="@raw/games_bg" />
-
             <Button
                 android:id="@+id/newMatch"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="52dp"
+                android:layout_marginEnd="14dp"
                 android:background="@drawable/btn_dialog_yes"
                 android:foreground="?attr/selectableItemBackgroundBorderless"
-                android:minWidth="200dp"
-                android:minHeight="50dp"
-                android:paddingHorizontal="28dp"
-                android:paddingVertical="12dp"
+                android:minWidth="190dp"
+                android:paddingHorizontal="26dp"
                 android:text="@string/start_new_match"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"
-                android:textSize="16sp"
+                android:textSize="15sp"
                 android:textStyle="bold"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toStartOf="@+id/animationView2"
-                app:layout_constraintStart_toEndOf="@+id/animationView3"
-                app:layout_constraintTop_toTopOf="parent" />
+                tools:ignore="ButtonStyle" />
 
-            <com.airbnb.lottie.LottieAnimationView
-                android:id="@+id/animationView2"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
-                android:layout_marginStart="12dp"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintDimensionRatio="1:1"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintHeight_max="84dp"
-                app:layout_constraintStart_toEndOf="@+id/newMatch"
-                app:layout_constraintTop_toTopOf="parent"
-                app:layout_constraintWidth_max="84dp"
-                app:lottie_autoPlay="true"
-                app:lottie_loop="true"
-                app:lottie_rawRes="@raw/games_bg" />
-
-        </androidx.constraintlayout.widget.ConstraintLayout>
+            <Button
+                android:id="@+id/btnShareResult"
+                android:layout_width="wrap_content"
+                android:layout_height="52dp"
+                android:background="@drawable/btn_share_pill"
+                android:drawableStart="@drawable/ic_share"
+                android:drawablePadding="8dp"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:minWidth="166dp"
+                android:paddingHorizontal="22dp"
+                android:text="@string/share_result"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                tools:ignore="ButtonStyle" />
+        </LinearLayout>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
