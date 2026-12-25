@@ -6,49 +6,35 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
-import android.widget.CheckBox;
 import android.widget.EditText;
+import android.widget.RadioGroup;
 
 public class SingleFormActivity extends AppCompatActivity {
     Button start;
     EditText apl1,bpl1;
-    CheckBox servA, servB;
     int serveA = 0, serveB = 0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_single_form); apl1=findViewById(R.id.aplayer1);
+        setContentView(R.layout.activity_single_form);
+        InsetsHelper.applySystemBarPadding(findViewById(R.id.singleFormContent), true);
         apl1 = findViewById(R.id.aplayer1);
         bpl1=findViewById(R.id.bplayer1);
         start=findViewById(R.id.StartMatch);
-        servA = findViewById(R.id.checkBoxA);
-        servB = findViewById(R.id.checkBoxB);
 
 
 
-         servA.setOnClickListener(new View.OnClickListener() {
-             @Override
-             public void onClick(View view) {
-                 if (servA.isChecked())
-                 {
-                     serveA = 1;
-                     servB.setChecked(false);
-                 }
-
-             }
-         });
-         servB.setOnClickListener(new View.OnClickListener() {
-             @Override
-             public void onClick(View view) {
-                 if (servB.isChecked())
-                 {
-                     serveB = 1;
-                     servA.setChecked(false);
-                 }
-
-             }
-         });
+        RadioGroup serveRadioGroup = findViewById(R.id.serveRadioGroup);
+        serveRadioGroup.setOnCheckedChangeListener((group, checkedId) -> {
+            if (checkedId == R.id.radioButtonA) {
+                serveA = 1;
+                serveB = 0;
+            } else if (checkedId == R.id.radioButtonB) {
+                serveA = 0;
+                serveB = 1;
+            }
+        });
 
 
         start.setOnClickListener(new View.OnClickListener() {
@@ -71,5 +57,15 @@ public class SingleFormActivity extends AppCompatActivity {
         });// Button Start Match
     }
 
+    @Override
+    protected void onResume() {
+        super.onResume();
+        BgmManager.get(this).onNonScoringScreenResumed();
+    }
 
+    @Override
+    protected void onPause() {
+        super.onPause();
+        BgmManager.get(this).onNonScoringScreenPaused();
+    }
 }

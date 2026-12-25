@@ -15,6 +15,7 @@ public class DoublesChoiceActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_doubles_choice);
+        InsetsHelper.applySystemBarPadding(findViewById(R.id.doublesChoiceContent), false);
         internationalMatch=findViewById(R.id.International);
         localMatch=findViewById(R.id.Local);
 
@@ -33,5 +34,17 @@ public class DoublesChoiceActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        BgmManager.get(this).onNonScoringScreenResumed();
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        BgmManager.get(this).onNonScoringScreenPaused();
     }
 }// AppCompatActivity
