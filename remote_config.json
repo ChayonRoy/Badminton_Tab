@@ -1,0 +1,46 @@
+{
+  "parameters": {
+    "force_update_enabled": {
+      "defaultValue": {
+        "value": "false"
+      },
+      "description": "Set to true to force users below min_supported_version_code to update.",
+      "valueType": "BOOLEAN"
+    },
+    "min_supported_version_code": {
+      "defaultValue": {
+        "value": "4"
+      },
+      "description": "Minimum app versionCode allowed to run when force_update_enabled is true.",
+      "valueType": "NUMBER"
+    },
+    "latest_version_name": {
+      "defaultValue": {
+        "value": "1.0.4"
+      },
+      "description": "Latest published versionName shown inside the update dialog.",
+      "valueType": "STRING"
+    },
+    "update_title": {
+      "defaultValue": {
+        "value": "Update Required"
+      },
+      "description": "Title shown on the force-update dialog.",
+      "valueType": "STRING"
+    },
+    "update_message": {
+      "defaultValue": {
+        "value": "A new version of Badminton Tab is available with important improvements. Please update to continue."
+      },
+      "description": "Release notes or update message shown on the force-update dialog.",
+      "valueType": "STRING"
+    },
+    "update_url": {
+      "defaultValue": {
+        "value": "https://play.google.com/store/apps/details?id=com.chayonroy.BadmintonTab"
+      },
+      "description": "Play Store URL or direct download link opened when tapping Update Now.",
+      "valueType": "STRING"
+    }
+  }
+}

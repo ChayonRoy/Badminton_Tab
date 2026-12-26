@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "156825960687",
+    "project_id": "badminton-tab",
+    "storage_bucket": "badminton-tab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156825960687:android:cdbd3a812ba60970641b1a",
+        "android_client_info": {
+          "package_name": "com.chayonroy.BadmintonTab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBY_mGW95fPIbn5G3ZHOmlfQkVkBhBC20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
